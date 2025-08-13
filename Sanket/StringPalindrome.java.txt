@@ -1,0 +1,16 @@
+public class StringPalidrome {
+
+ // String palindrome check
+    public static boolean isPalindrome(String s) {
+        s = s.replaceAll("\\s+", "").toLowerCase();
+        String reversed = new StringBuilder(s).reverse().toString();
+        return s.equals(reversed);
+    }
+    
+          public static void main(String[] args) {
+        // Palindrome test
+        System.out.println("Palindrome Check: 'Madam' -> " + isPalindrome("Madam"));
+        System.out.println("Palindrome Check: 'Hello' -> " + isPalindrome("Hello"));
+}
+
+}
